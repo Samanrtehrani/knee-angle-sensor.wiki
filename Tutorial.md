@@ -7,6 +7,10 @@ In this tutorial we will first cover how to hook up an Arduino Pro with our Blue
 
 # Hardware Used In This Tutorial
 
-* Arduino Pro
-![aa](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png)
-* Arduin k
+* ARDUINO PRO MINI 328 - 5V/16MHZ
+[Sparkfun Page](https://www.sparkfun.com/products/11113)
+* Bluetooth Mate Gold    
+[Sparkfun Page](https://www.sparkfun.com/products/12580)
+* Rotary Potentiometer ( it can be any type, doesn't matter in the context of this tutorial)
+* The [FTDI Basic Breakout - 3.3V](http://www.sparkfun.com/products/9873) board and a USB mini-B cable to connect it to your computer
+* Lithium Polymer battery with 3.7V nominal voltage
