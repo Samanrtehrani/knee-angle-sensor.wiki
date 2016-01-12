@@ -5,8 +5,8 @@ In this tutorial we will first cover how to hook up an Arduino Pro with our Blue
 
 
 
-#Hardware Used In This Tutorial
+# Hardware Used In This Tutorial
 
 * Arduino Pro
-
+![aa](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png)
 * Arduin k
